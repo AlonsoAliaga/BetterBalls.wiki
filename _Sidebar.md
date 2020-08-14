@@ -3,4 +3,4 @@
 ## Features
 + [Features list](https://www.spigotmc.org/resources/X/)
 ## Developer API
-+ [BetteBallsAPI](https://github.com/AlonsoAliaga/BetteBalls/wiki/BetteBallsAPI)
++ [BetteBallsAPI](https://github.com/AlonsoAliaga/BetterBalls/wiki/BetteBallsAPI)
