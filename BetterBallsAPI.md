@@ -1,5 +1,5 @@
 # BetterBallsAPI
-BetterBessAPI can be used to make some checks easily.
+BetterBallsAPI can be used to make some checks easily.
 ## `com.alonsoaliaga.betterballs.api.BetterBallsAPI`
 ### Available methods
 ### `ItemStack createBall()`
