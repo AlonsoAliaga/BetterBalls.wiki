@@ -1,4 +1,4 @@
-# BetterBessAPI
+# BetterBallsAPI
 BetterBessAPI can be used to make some checks easily.
 ## `com.alonsoaliaga.betterballs.api.BetterBallsAPI`
 ### Available methods
